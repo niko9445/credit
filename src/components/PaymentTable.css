@@ -1,0 +1,67 @@
+.table-container {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--card-border);
+  margin-top: 2rem;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.table-title {
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  min-width: 800px;
+}
+
+.payment-table th {
+  background: linear-gradient(to right, var(--accent), #7d75ff);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  font-weight: 500;
+  position: sticky;
+  top: 0;
+}
+
+.payment-table td {
+  padding: 0.8rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.payment-table tr:hover td {
+  background: rgba(108, 99, 255, 0.05);
+}
+
+.payment-table tr:last-child td {
+  border-bottom: none;
+}
+
+.payment-table tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+@media (max-width: 768px) {
+  .table-container {
+    padding: 1.5rem;
+  }
+  
+  .table-title {
+    font-size: 1.3rem;
+  }
+}
